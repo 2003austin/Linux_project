@@ -53,7 +53,11 @@ obj-y += rcu/
 obj-y += livepatch/
 obj-y += dma/
 obj-y += entry/
+# project 1
 obj-y += my_get_physical_addresses.o
+
+# project 2
+obj-y += project_2_syscall/wait_queue.o
 
 obj-$(CONFIG_KCMP) += kcmp.o
 obj-$(CONFIG_FREEZER) += freezer.o
